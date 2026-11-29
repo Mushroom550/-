@@ -4,8 +4,8 @@ def palind(num):
     orig=num
     revers=0
     while num > 0:
-        dig=num%10
-        revers=revers*10+dig
+        dig=num % 10
+        revers = revers * 10 + dig
         num //= 10
     return orig == revers
 print(palind(123321))
