@@ -5,4 +5,4 @@ prices = {
 }
 
 for product, price in prices.items():
-    print(f"{product}:{price}")
+    print(f"{product}-{price}руб.")
